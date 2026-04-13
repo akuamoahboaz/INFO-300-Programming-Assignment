@@ -63,4 +63,4 @@ for (var i = 0; i < employees.length; i++) {
     console.log('Total Pay: $' + e.totalPay.toFixed(2))
 }
 
-console.log('\nHighest Paid Employee: ' + highest.name + ' ($' + highest.totalPay.toFixed(2) + ')')
+console.log('\nHighest Paid Employee: ' + highest.name + ' ($' + highest.totalPay.toFixed(2) + ')') 
